@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-gb">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="color-scheme" content="dark"/>
+    <meta name="robots" content="index, follow"/>
+<meta name="twitter:site" content="@SarahRogue81"/>    <title>using ZSH or Fish on a Googlebook | Sarah's Website</title>
+    <link href="https://sarah-rogue.me/feed.xml" type="application/atom+xml"
+          rel="alternate" title="Sarah's Website Atom Feed"/>
+    <link rel="icon" href="https://sarah-rogue.me/favicon.ico" sizes="any"/>
+    <link rel="icon" href="https://sarah-rogue.me/favicon.svg" type="image/svg+xml"/>
+    <link rel="apple-touch-icon" href="https://sarah-rogue.me/apple-touch-icon.png"/>
+    <link rel="manifest" href="https://sarah-rogue.me/manifest.json"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Lexend:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"/>
+    <link rel="stylesheet" href="https://sarah-rogue.me/theme/css/base.css"/>
+<link rel="stylesheet" href="https://sarah-rogue.me/theme/css/article.css"/><link rel="stylesheet" href="https://sarah-rogue.me/css/styles.css"/></head>
+<body>
+<header class="site-header">
+    <a class="brand" href="https://sarah-rogue.me/">
+<img class="avatar" src="https://sarah-rogue.me/images/avatar.webp" alt="" width="75" height="75"/>        <span class="site-name">Sarah's Website</span>
+    </a>
+
+    <div class="search">
+        <script async src="63e67857956e74084">
+        </script>
+        <div class="gcse-search"></div>
+    </div>
+
+    <nav class="site-nav" aria-label="Main">
+        <a href="https://sarah-rogue.me/blog/">Blog</a>
+            <a href="https://sarah-rogue.me/about.html">About</a>
+            <a href="SarahRogue81" rel="me" aria-label="Mastodon">
+                <i class="fa-brands fa-mastodon" aria-hidden="true"></i>
+            </a>
+    </nav>
+</header>
+
+<div class="site-body">
+    <aside class="sidebar">
+<p class="bio">Sarah blogs about everthing tech and gaming - from Android, ChromeOS, Googlebooks, coding, Windows 11, and Linux to gaming, raising her kids, and more. she is a geeky emo girl who loves to share</p>
+        <details class="follow" open>
+            <summary>
+                <span>Follow Me</span>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <ul>
+                <li><a href="https://sarah-rogue.me/feed.xml">
+                    <i class="fa-solid fa-rss" aria-hidden="true"></i>Newsfeed</a></li>
+                <li><a href="https://bsky.app/profile/sarah-rogue.me">
+                    <i class="fa-brands fa-bluesky" aria-hidden="true"></i>@Bluesky</a></li>
+                <li><a href="https://github.com/SarahRogue81">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>@GitHub</a></li>
+                <li><a href="https://twitter.com/SarahRogue81">
+                    <i class="fa-brands fa-twitter" aria-hidden="true"></i>@Twitter</a></li>
+            </ul>
+        </details>
+    </aside>
+
+    <main class="main">
+<article class="card">
+    <h1>using ZSH or Fish on a Googlebook</h1>
+    <div class="prose"><div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>not everyone likes bash</p>
+</div>
+<div class="paragraph">
+<p>the <code>droid</code> user can only use bash<br>
+<code>chsh</code> doesn&#8217;t work because the Antigravity app uses it</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_first_steps">first steps</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>obviously, install the shell using <code>apt install</code></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_the_easy_way">the easy way</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>create an alias in <code>.bashrc</code></p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">alias fish_shell="exec fish -l"</code></pre>
+</div>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">alias zsh_shell="exec zsh -l"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>if you don&#8217;t want your <code>$SHELL</code> variable to point to <code>/bin/bash</code></p>
+</div>
+<div class="paragraph">
+<p>for <code>fish</code></p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-fish" data-lang="fish">vi ~/.config/fish/conf.d/environ.fish</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>insert</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-text" data-lang="text">set -gx SHELL /usr/bin/fish</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>or, for <code>zsh</code></p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-zsh" data-lang="zsh">vi ~/.zshrc</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>insert</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-text" data-lang="text">export SHELL=/usr/bin/zsh</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_creating_a_new_user_the_hard_way">creating a new user (the hard way)</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>i want to keep the <code>droid</code> user mainly for the Antigravity app</p>
+</div>
+<div class="paragraph">
+<p>so want to create a new user <code>emogirl</code></p>
+</div>
+<div class="sect2">
+<h3 id="_use_root">use <code>root</code></h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">sudo su -</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_adduser"><code>adduser</code></h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">adduser emogirl</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_usermod"><code>usermod</code></h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">usermod -a -G sudo -s /usr/bin/fish</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>use <code>/usr/bin/zsh</code> for <code>zsh</code></p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_fix_sudo_to_be_like_droid">fix <code>sudo</code> to be like <code>droid</code></h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">cd /etc/sudoers.d
+cp 90-cloud-init-users emogirl
+vi emogirl</code></pre>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>delete the first five lines</p>
+</li>
+<li>
+<p>on line two, change <code>debian</code> to <code>emogirl</code></p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_obviously">obviously</h3>
+<div class="paragraph">
+<p>for all these steps, use your new username instead of <code>emogirl</code></p>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_outro">outro</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>i personally, use both ways - but you can use one or the other</p>
+</div>
+<div class="paragraph">
+<p>and there are other shells - just follows these steps for your shell of choice</p>
+</div>
+</div>
+</div></div>
+    <footer class="card-meta">
+    <div class="card-meta-lines">
+        <span><i class="fa-solid fa-calendar" aria-hidden="true"></i><time datetime="2026-11-28T00:00:00-05:00">28 November 2026</time></span>
+        <span><i class="fa-solid fa-user-pen" aria-hidden="true"></i>by <a href="https://sarah-rogue.me/author/sarah-rogue.html">Sarah Rogue</a></span>
+        <span><i class="fa-solid fa-paperclip" aria-hidden="true"></i><a href="https://sarah-rogue.me/category/googlebook.html">Googlebook</a></span>
+        <span><i class="fa-solid fa-tags" aria-hidden="true"></i><a href="https://sarah-rogue.me/tag/shells.html">#shells</a></span>
+    </div>
+    <i class="fa-solid fa-newspaper card-meta-icon" aria-hidden="true"></i>
+</footer>
+
+</article>
+    </main>
+</div>
+
+<footer class="site-footer">
+        Contact me at <a href="mailto:emo-girl@sarah-rogue.me">emo-girl@sarah-rogue.me</a>
+</footer>
+
+<script src="https://kit.fontawesome.com/9208356911.js" crossorigin="anonymous"></script></body>
+</html>
