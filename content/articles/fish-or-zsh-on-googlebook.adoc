@@ -1,0 +1,89 @@
+= using ZSH or Fish on a Googlebook
+:category: Googlebook
+:date: 2026-11-28
+:summary: Gangle's song from YouTube
+:tags: shells
+
+not everyone likes bash
+
+the `droid` user can only use bash +
+`chsh` doesn't work because the Antigravity app uses it
+
+== first steps
+
+obviously, install the shell using `apt install`
+
+== the easy way
+
+create an alias in `.bashrc`
+
+[source, bash]
+alias fish_shell="exec fish -l"
+
+[source, bash]
+alias zsh_shell="exec zsh -l"
+
+if you don't want your `$SHELL` variable to point to `/bin/bash`
+
+for `fish`
+
+[source, fish]
+vi ~/.config/fish/conf.d/environ.fish
+
+insert
+
+[source, text]
+set -gx SHELL /usr/bin/fish
+
+or, for `zsh`
+
+[source, zsh]
+vi ~/.zshrc
+
+insert
+
+[source, text]
+export SHELL=/usr/bin/zsh
+
+## creating a new user (the hard way)
+
+i want to keep the `droid` user mainly for the Antigravity app
+
+so want to create a new user `emogirl`
+
+=== use `root`
+
+[source, bash]
+sudo su -
+
+=== `adduser`
+
+[source, bash]
+adduser emogirl
+
+=== `usermod`
+
+[source, bash]
+usermod -a -G sudo -s /usr/bin/fish
+
+use `/usr/bin/zsh` for `zsh`
+
+=== fix `sudo` to be like `droid`
+
+[source, bash]
+cd /etc/sudoers.d
+cp 90-cloud-init-users emogirl
+vi emogirl
+
+- delete the first five lines
+- on line two, change `debian` to `emogirl`
+
+=== obviously
+
+for all these steps, use your new username instead of `emogirl`
+
+== outro
+
+i personally, use both ways - but you can use one or the other
+
+and there are other shells - just follows these steps for your shell of choice
