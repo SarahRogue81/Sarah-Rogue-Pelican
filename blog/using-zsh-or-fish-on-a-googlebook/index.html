@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="color-scheme" content="dark"/>
     <meta name="robots" content="index, follow"/>
-<meta name="twitter:site" content="@SarahRogue81"/>    <title>using ZSH or Fish on a Googlebook | Sarah's Website</title>
+<meta name="twitter:site" content="@SarahRogue81"/>    <title>using Zsh or Fish on a Googlebook | Sarah's Website</title>
     <link href="https://sarah-rogue.me/feed.xml" type="application/atom+xml"
           rel="alternate" title="Sarah's Website Atom Feed"/>
     <link rel="icon" href="https://sarah-rogue.me/favicon.ico" sizes="any"/>
@@ -62,15 +62,15 @@
 
     <main class="main">
 <article class="card">
-    <h1>using ZSH or Fish on a Googlebook</h1>
+    <h1>using Zsh or Fish on a Googlebook</h1>
     <div class="prose"><div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>not everyone likes bash</p>
+<p>not everyone likes Bash</p>
 </div>
 <div class="paragraph">
-<p>the <code>droid</code> user can only use bash<br>
-<code>chsh</code> doesn&#8217;t work because the Antigravity app uses it</p>
+<p>the <code>droid</code> user can only use Bash<br>
+<code>chsh</code> doesn&#8217;t work because the Antigravity app must use Bash</p>
 </div>
 </div>
 </div>
@@ -102,7 +102,7 @@
 <p>if you don&#8217;t want your <code>$SHELL</code> variable to point to <code>/bin/bash</code></p>
 </div>
 <div class="paragraph">
-<p>for <code>fish</code></p>
+<p>for Fish</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -118,7 +118,7 @@
 </div>
 </div>
 <div class="paragraph">
-<p>or, for <code>zsh</code></p>
+<p>or, for Zsh</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -168,7 +168,7 @@
 </div>
 </div>
 <div class="paragraph">
-<p>use <code>/usr/bin/zsh</code> for <code>zsh</code></p>
+<p>use <code>/usr/bin/zsh</code> for Zsh</p>
 </div>
 </div>
 <div class="sect2">
@@ -192,9 +192,25 @@ vi emogirl</code></pre>
 </div>
 </div>
 <div class="sect2">
+<h3 id="_set_alias">set alias</h3>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">vi /home/droid/.bashrc</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>insert</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-bash" data-lang="bash">alias eg="sudo su - emogirl"</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
 <h3 id="_obviously">obviously</h3>
 <div class="paragraph">
-<p>for all these steps, use your new username instead of <code>emogirl</code></p>
+<p>for all these steps, use your new username instead of <code>emogirl</code> (<code>eg</code>)</p>
 </div>
 </div>
 </div>
