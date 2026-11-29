@@ -1,13 +1,13 @@
-= using ZSH or Fish on a Googlebook
+= using Zsh or Fish on a Googlebook
 :category: Googlebook
 :date: 2026-11-28
 :summary: Gangle's song from YouTube
 :tags: shells
 
-not everyone likes bash
+not everyone likes Bash
 
-the `droid` user can only use bash +
-`chsh` doesn't work because the Antigravity app uses it
+the `droid` user can only use Bash +
+`chsh` doesn't work because the Antigravity app must use Bash
 
 == first steps
 
@@ -25,7 +25,7 @@ alias zsh_shell="exec zsh -l"
 
 if you don't want your `$SHELL` variable to point to `/bin/bash`
 
-for `fish`
+for Fish
 
 [source, fish]
 vi ~/.config/fish/conf.d/environ.fish
@@ -35,7 +35,7 @@ insert
 [source, text]
 set -gx SHELL /usr/bin/fish
 
-or, for `zsh`
+or, for Zsh
 
 [source, zsh]
 vi ~/.zshrc
@@ -49,7 +49,7 @@ export SHELL=/usr/bin/zsh
 
 i want to keep the `droid` user mainly for the Antigravity app
 
-so want to create a new user `emogirl`
+so i want to create a new user `emogirl`
 
 === use `root`
 
@@ -66,7 +66,7 @@ adduser emogirl
 [source, bash]
 usermod -a -G sudo -s /usr/bin/fish
 
-use `/usr/bin/zsh` for `zsh`
+use `/usr/bin/zsh` for Zsh
 
 === fix `sudo` to be like `droid`
 
@@ -78,9 +78,19 @@ vi emogirl
 - delete the first five lines
 - on line two, change `debian` to `emogirl`
 
+=== set alias
+
+[source, bash]
+vi /home/droid/.bashrc
+
+insert
+
+[source, bash]
+alias eg="sudo su - emogirl"
+
 === obviously
 
-for all these steps, use your new username instead of `emogirl`
+for all these steps, use your new username instead of `emogirl` (`eg`)
 
 == outro
 
