@@ -64,7 +64,7 @@ adduser emogirl
 === `usermod`
 
 [source, bash]
-usermod -a -G sudo -s /usr/bin/fish
+usermod -a -G sudo -s /usr/bin/fish emogirl
 
 use `/usr/bin/zsh` for Zsh
 
