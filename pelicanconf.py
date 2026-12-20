@@ -64,7 +64,7 @@ TWITTER_USERNAME = os.getenv('TWITTER_USERNAME')
 # social links (sidebar "Follow Me" and header); leave unset in .env to hide
 BLUESKY_HANDLE = os.getenv('BLUESKY_HANDLE')
 GITHUB_USERNAME = os.getenv('GITHUB_USERNAME')
-MASTODON_URL = os.getenv('MASTODON_URL')
+MASTODON_USERNAME = os.getenv('MASTODON_USERNAME')
 USE_FOLDER_AS_CATEGORY = False
 
 # for sitemap plugin
