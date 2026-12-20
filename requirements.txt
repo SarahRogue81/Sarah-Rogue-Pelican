@@ -1,12 +1,12 @@
 anyio==4.16.0
 blinker==1.9.0
-docutils==0.23
+docutils==0.23.2
 feedgenerator==2.2.1
 ghp-import==2.1.0
-idna==3.20
+idna==3.22
 invoke==3.0.3
 Jinja2==3.1.6
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 ordered-set==4.1.0
