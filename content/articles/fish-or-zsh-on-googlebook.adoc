@@ -1,4 +1,4 @@
-= using Zsh or Fish on a Googlebook
+= using Zsh or Fish on a Googlebook (Terminal)
 :category: Googlebook
 :date: 2026-11-28
 :summary: Gangle's song from YouTube
@@ -18,32 +18,10 @@ obviously, install the shell using `apt install`
 create an alias in `.bashrc`
 
 [source, bash]
-alias fish_shell="exec fish -l"
+alias gofish="SHELL=/usr/bin/fish exec fish -l"
 
 [source, bash]
-alias zsh_shell="exec zsh -l"
-
-if you don't want your `$SHELL` variable to point to `/bin/bash`
-
-for Fish
-
-[source, fish]
-vi ~/.config/fish/conf.d/environ.fish
-
-insert
-
-[source, text]
-set -gx SHELL /usr/bin/fish
-
-or, for Zsh
-
-[source, zsh]
-vi ~/.zshrc
-
-insert
-
-[source, text]
-export SHELL=/usr/bin/zsh
+alias gozsh="SHELL=/usr/bin/fish exec zsh -l"
 
 ## creating a new user (the hard way)
 
