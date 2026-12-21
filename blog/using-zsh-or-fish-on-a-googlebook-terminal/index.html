@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="color-scheme" content="dark"/>
     <meta name="robots" content="index, follow"/>
-<meta name="twitter:site" content="@SarahRogue81"/>    <title>using Zsh or Fish on a Googlebook | Sarah's Website</title>
+<meta name="twitter:site" content="@SarahRogue81"/>    <title>using Zsh or Fish on a Googlebook (Terminal) | Sarah's Website</title>
     <link href="https://sarah-rogue.me/feed.xml" type="application/atom+xml"
           rel="alternate" title="Sarah's Website Atom Feed"/>
     <link rel="icon" href="https://sarah-rogue.me/favicon.ico" sizes="any"/>
@@ -62,7 +62,7 @@
 
     <main class="main">
 <article class="card">
-    <h1>using Zsh or Fish on a Googlebook</h1>
+    <h1>using Zsh or Fish on a Googlebook (Terminal)</h1>
     <div class="prose"><div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
@@ -90,47 +90,12 @@
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlight"><code class="language-bash" data-lang="bash">alias fish_shell="exec fish -l"</code></pre>
+<pre class="highlight"><code class="language-bash" data-lang="bash">alias gofish="SHELL=/usr/bin/fish exec fish -l"</code></pre>
 </div>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlight"><code class="language-bash" data-lang="bash">alias zsh_shell="exec zsh -l"</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>if you don&#8217;t want your <code>$SHELL</code> variable to point to <code>/bin/bash</code></p>
-</div>
-<div class="paragraph">
-<p>for Fish</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlight"><code class="language-fish" data-lang="fish">vi ~/.config/fish/conf.d/environ.fish</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>insert</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlight"><code class="language-text" data-lang="text">set -gx SHELL /usr/bin/fish</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>or, for Zsh</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlight"><code class="language-zsh" data-lang="zsh">vi ~/.zshrc</code></pre>
-</div>
-</div>
-<div class="paragraph">
-<p>insert</p>
-</div>
-<div class="listingblock">
-<div class="content">
-<pre class="highlight"><code class="language-text" data-lang="text">export SHELL=/usr/bin/zsh</code></pre>
+<pre class="highlight"><code class="language-bash" data-lang="bash">alias gozsh="SHELL=/usr/bin/fish exec zsh -l"</code></pre>
 </div>
 </div>
 </div>
