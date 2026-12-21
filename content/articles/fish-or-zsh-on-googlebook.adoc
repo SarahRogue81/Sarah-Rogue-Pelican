@@ -1,7 +1,7 @@
-= using Zsh or Fish on a Googlebook (Terminal)
+= using Fish or Zsh on a Googlebook (Terminal)
 :category: Googlebook
 :date: 2026-11-28
-:summary: Gangle's song from YouTube
+:summary: how to use Fish or Zsh on the Googlebook's Terminal
 :tags: shells
 
 not everyone likes Bash
@@ -20,10 +20,14 @@ create an alias in `.bashrc`
 [source, bash]
 alias gofish="SHELL=/usr/bin/fish exec fish -l"
 
-[source, bash]
-alias gozsh="SHELL=/usr/bin/fish exec zsh -l"
+or
 
-## creating a new user (the hard way)
+[source, bash]
+alias gozsh="SHELL=/usr/bin/zsh exec zsh -l"
+
+just type `gofish` or `gozsh` and you're in the shell of your choice
+
+== creating a new user (the hard way)
 
 i want to keep the `droid` user mainly for the Antigravity app
 
